@@ -1,15 +1,12 @@
-# ORBINEX
+# ORBINEX — Corporate Website Concept
 
-A responsive, static corporate landing page for the proposed ORBINEX technology brand.
+A responsive, static one-page corporate website for the proposed ORBINEX technology brand.
 
-## Sections
-- Company introduction and vision
-- Five proposed technology divisions
-- Product concepts: StudyMate AI, CareerAI and BusinessAI
-- Guiding principles
+## Preview
+This site is plain HTML and inline CSS. No build tools or package installation are required.
 
-## Deployment
-This repository is configured for GitHub Pages. The entry point is index.html in the repository root.
+## GitHub Pages
+The site is served from the repository root on the main branch.
 
-## Brand status
-ORBINEX is a provisional working name. Trademark, company-name and domain availability have not been confirmed. The products and divisions on this website are concepts, not claims of launched services or registered business entities.
+## Before a commercial launch
+ORBINEX is a provisional working name. Verify company-name, trademark and domain availability before presenting it as a registered company or investing in a custom domain. Product names and descriptions are concepts only and do not represent launched services.
